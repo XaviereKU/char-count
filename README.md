@@ -1,4 +1,4 @@
-# char-count
+# xaviereku-char-count
 
 글을 신청서의 글자 수 제한에 맞게 줄이고, 글자 수를 코드로 정확히 세어 주는 Claude Code 플러그인입니다.
 
@@ -8,7 +8,7 @@ Claude Code에서 차례로 입력합니다.
 
 ```
 /plugin marketplace add XaviereKU/char-count
-/plugin install char-count@char-count-market
+/plugin install xaviereku-char-count@xaviereku-market
 ```
 
 설치하고 나면 `/reload-plugins`를 입력하거나 Claude Code를 새로 시작합니다.
