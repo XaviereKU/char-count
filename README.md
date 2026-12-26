@@ -4,10 +4,10 @@
 
 ## 설치
 
-Claude Code에서 차례로 입력합니다. `<GitHub아이디>/<저장소이름>`은 이 저장소의 GitHub 주소입니다.
+Claude Code에서 차례로 입력합니다.
 
 ```
-/plugin marketplace add <GitHub아이디>/<저장소이름>
+/plugin marketplace add XaviereKU/char-count
 /plugin install char-count@char-count-market
 ```
 
